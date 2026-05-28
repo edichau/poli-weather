@@ -1,0 +1,22 @@
+{
+  "balance": 10000.0,
+  "max_bet": 20.0,
+  "min_ev": 0.1,
+  "min_price": 0.02,
+  "max_price": 0.45,
+  "min_volume": 500,
+  "min_prob": 0.08,
+  "min_edge": 0.03,
+  "min_hours": 2.0,
+  "max_hours": 72.0,
+  "kelly_fraction": 0.25,
+  "use_ensemble": true,
+  "ensemble_weight": 0.8,
+  "ensemble_min_members": 20,
+  "ensemble_model_us": "gfs_seamless",
+  "ensemble_model_global": "ecmwf_ifs025",
+  "scan_interval": 3600,
+  "calibration_min": 30,
+  "vc_key": "YOUR_KEY_HERE",
+  "max_slippage": 0.03
+}
